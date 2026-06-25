@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Joe Pris C. Calpito | Full Stack Web Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "deep-earth": "#3D2B1F",
+                        "on-primary-fixed": "#321200",
+                        "on-secondary-fixed": "#331200",
+                        "inverse-on-surface": "#faf0dc",
+                        "on-tertiary-container": "#e9caa0",
+                        "on-secondary-container": "#682c00",
+                        "inverse-surface": "#353023",
+                        "surface-bright": "#fff8f0",
+                        "secondary-container": "#fd8a42",
+                        "primary": "#6c2f00",
+                        "primary-fixed": "#ffdbc9",
+                        "surface-container-low": "#fdf3df",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "terracotta-muted": "#BC6128",
+                        "inverse-primary": "#ffb68c",
+                        "on-tertiary-fixed-variant": "#584324",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#ebe2ce",
+                        "surface-container-high": "#f1e7d4",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-surface-variant": "#54433a",
+                        "surface": "#fff8f0",
+                        "surface-container": "#f7edd9",
+                        "primary-fixed-dim": "#ffb68c",
+                        "tertiary-fixed-dim": "#e1c299",
+                        "outline": "#877369",
+                        "on-secondary-fixed-variant": "#763300",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#281801",
+                        "surface-variant": "#ebe2ce",
+                        "on-background": "#1f1b0f",
+                        "soft-clay": "#F4EBD9",
+                        "primary-container": "#8b4513",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#e2d9c6",
+                        "on-primary-fixed-variant": "#753401",
+                        "outline-variant": "#dac2b6",
+                        "secondary": "#9b4500",
+                        "tertiary-container": "#6b5433",
+                        "secondary-fixed-dim": "#ffb68e",
+                        "tertiary-fixed": "#feddb3",
+                        "background": "#fff8f0",
+                        "on-primary-container": "#ffc29f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1140px",
+                        "stack-md": "1.5rem",
+                        "section-padding": "6rem",
+                        "stack-sm": "0.5rem",
+                        "gutter": "2rem",
+                        "stack-lg": "3rem"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["13px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-card-shadow {
+            box-shadow: 0 10px 30px rgba(61, 43, 31, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<span class="font-headline-md text-headline-md-mobile text-primary tracking-tight">Joe Pris C.</span>
+<button class="text-primary cursor-pointer active:scale-95 transition-transform" id="menu-toggle">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<!-- Side Drawer (NavigationDrawer) -->
+<div class="fixed inset-y-0 left-0 z-[60] w-80 bg-surface -translate-x-full transition-transform duration-300 ease-in-out shadow-lg rounded-r-xl md:hidden" id="drawer">
+<div class="flex flex-col h-full py-8">
+<div class="px-6 mb-8">
+<h2 class="font-headline-md text-headline-md text-primary">Joe Pris C. Calpito</h2>
+<p class="text-on-surface-variant font-body-md">Developer Portfolio</p>
+</div>
+<nav class="flex-grow">
+<a class="flex items-center gap-4 bg-soft-clay text-primary rounded-full px-6 py-3 my-1 mx-2 transition-all" href="#home">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-body-md">Home</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant px-6 py-3 my-1 mx-2 hover:bg-surface-container-high transition-all" href="#projects">
+<span class="material-symbols-outlined" data-icon="dvr">dvr</span>
+<span class="font-body-md">Projects</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant px-6 py-3 my-1 mx-2 hover:bg-surface-container-high transition-all" href="#techstack">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+<span class="font-body-md">Techstack</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant px-6 py-3 my-1 mx-2 hover:bg-surface-container-high transition-all" href="#contact">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-body-md">Contact</span>
+</a>
+</nav>
+</div>
+</div>
+<div class="fixed inset-0 bg-black/20 z-[55] hidden backdrop-blur-sm" id="overlay"></div>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="px-gutter py-section-padding" id="home">
+<div class="max-w-container-max mx-auto flex flex-col items-center text-center">
+<div class="w-48 h-48 rounded-full overflow-hidden mb-8 border-4 border-soft-clay soft-card-shadow">
+<img alt="Joe Pris C. Calpito" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsgZ7K3ypKL--TfwaAjOVg_2dIybrHxxViqXvUWMIAvoXnNmfB42howJGUKL4gF4VB90kyw1qYSFdmgs7O-Hpxf5JysYVVId6oM2eXIgbIB2fsDyuZmDfs-S8B9S_14K_HPsv6OWjzJIrrcJ_DjKzDhI2Kwqlz5rT4ePCEHwKFdMHYth2MyP4vTO5dBxntO2j2pTMTA9M2KC6Nc70COef7IydkMPqgU4Hw2bYybkmTFlIOJOwg__2hvSg8T"/>
+</div>
+<h1 class="font-display-lg text-display-lg text-deep-earth mb-4">Joe Pris C. Calpito</h1>
+<p class="font-headline-md text-headline-md-mobile text-secondary-container mb-6 italic">Full Stack Web Developer</p>
+<div class="max-w-2xl space-y-4">
+<p class="font-body-lg text-on-surface-variant">
+                        Hi, my name is Joe. I am a software developer with experience in .NET/C# and JavaScript technologies. I am passionate about building web and software applications using ReactJS, TypeScript, Node.js, and ASP.NET.
+                    </p>
+<p class="font-body-md text-on-surface-variant opacity-80">
+                        I am a motivated and adaptable developer who enjoys taking on new challenges and continuously improving my skills. I strive to create efficient, user-friendly solutions while contributing positively to the success of the team and organization.
+                    </p>
+</div>
+<div class="mt-8">
+<a class="inline-flex items-center bg-secondary text-on-secondary px-8 py-4 rounded-full font-label-sm uppercase tracking-widest hover:scale-105 transition-transform duration-300" href="https://joepriscalpito.vercel.app">
+                        Learn more about me
+                    </a>
+</div>
+</div>
+</section>
+<!-- Projects Section (Reverted to Vertical List) -->
+<section class="bg-surface-container-low py-section-padding px-gutter" id="projects">
+<div class="max-w-3xl mx-auto">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg-mobile text-deep-earth">My Projects</h2>
+<hr class="mt-4 border-tertiary/20"/>
+</div>
+<div class="space-y-16">
+<!-- Project Item 1 -->
+<div class="flex flex-col gap-6">
+<img alt="Ecommerce API Documentation" class="w-full h-auto rounded-lg" src="https://lh3.googleusercontent.com/aida/AP1WRLtKTdu_dYpHCSVpJlsK6FEsr-pKGNf1LCBiZ6PMkPb9Cugj0o4scTIRjjY2zs2KEW2w7Yfq5Ts2od9t1IJdux7sInEpLVdq3tQnrxCfjsf_CwchXWNF_XMAS_Zpb_AYIYDPdoKGmtpZGitXqNHBLDn6l8MPG0DFxiWOt8tZFTgwfq_HjRNGgLdlf2JbGe-1lvh_hIs9sHMU1FnbqJ3ryocfDFNkMet17JlrXvMgyigyzOgtWnER-JbQi5g"/>
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-earth mb-2">Ecommerce API Documentation</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Dynamic E-Commerce Workflow Management. The system features dynamic routes for order processing, real-time inventory updates, and secure user authentication. Documented Backend API published publicly using Postman.</p>
+<a class="text-secondary font-label-sm flex items-center gap-2 hover:underline" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Item 2 -->
+<div class="flex flex-col gap-6">
+<img alt="Course Booking API" class="w-full h-auto rounded-lg" src="https://lh3.googleusercontent.com/aida/AP1WRLvBTgyOqZk5hfyjcjG_pOJVSP6IafDRax5NCu5RZdivqoYntYtZKRu4JF80yxQhdgUYJY3ispT3g3xOtzfcRZqXfM1gyIqgFQqmHMm4K1mXiwoOkZrovB_NQCxSezp68NFsiWFeumoahRgCW9ucByFBm3I_QyVY5g4K5rEJRdi4MYGE81VOZ3e1zvCpbGPQStwHeTNbOAoqLixY7aDv7I0uFDLHGIDZAj-QaUM3b8juNux_4mrbHpptEzY"/>
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-earth mb-2">Course Booking API Documentation</h3>
+<p class="font-body-md text-on-surface-variant mb-4">RESTful API for managing course enrollments, featuring user registration, authentication, and retrieval of user details. Publicly documented using Postman.</p>
+<a class="text-secondary font-label-sm flex items-center gap-2 hover:underline" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Item 3 -->
+<div class="flex flex-col gap-6">
+<img alt="Course Booking App" class="w-full h-auto rounded-lg" src="https://lh3.googleusercontent.com/aida/AP1WRLvgKPOBIXKFy7RFPXqZkgLlY2W4ggCsHMuEzBNTEI4IB7FHyDiN4MuA-Ip2lHrOHZy2FBUjA2Zw3phtGNzS_UAlqHBdmgXNoG29iFKmO-F1_xe55gNkyxPnB80PYVpywgGYXPQhsVQjS5-c_z0Oq56MJok-x8LauAPUuBH8yQDLarN5_fvPWi8ma2lMFyK46ajjyWftun4RQeSkm_8dekqfGoSJmqtVFIcYFvDo22qAAIA7JxQ8gX_1GYT9"/>
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-earth mb-2">Course Booking App</h3>
+<p class="font-body-md text-on-surface-variant mb-4">A MERN-stack course enrollment system featuring user registration, authentication, and profile management. Authenticated users can create, update, archive, and activate courses.</p>
+<a class="text-secondary font-label-sm flex items-center gap-2 hover:underline" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Item 4 -->
+<div class="flex flex-col gap-6">
+<img alt="E-commerce App" class="w-full h-auto rounded-lg" src="https://lh3.googleusercontent.com/aida/AP1WRLtjl9GX1QE8MMDeq89WKJMSbfcs8rq2jvM6fD_nRzXET1L81jJAu27I-N6M0G2vee6njjdDHs3ffJY4U3qsQSNe7yhL_PiRBJpCkP-7j5lfXZtIlAAeOWuoxTkEPPILG4gqn9y-rxYYuPe4eebjdCh4XNLNQrB7EPUDHT466tDmNPQSwdMaTHdjn0vwpdRHm90SA76UfZltLQ6nGMg6-UPDJzVfIvmbrrkR__XHWKMc2GJ4fmqSQ_5WlVk"/>
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-earth mb-2">E-commerce App</h3>
+<p class="font-body-md text-on-surface-variant mb-4">MERN E-Commerce Platform. The platform features dynamic product catalog with filtering and sorting, real-time search, and a comprehensive admin dashboard.</p>
+<a class="text-secondary font-label-sm flex items-center gap-2 hover:underline" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Item 5 -->
+<div class="flex flex-col gap-6">
+<img alt="Airline Booking System Prototype" class="w-full h-auto rounded-lg" src="https://lh3.googleusercontent.com/aida/AP1WRLscz2mYnywyIIPPCmfNDSnazmKOcBIf_GoSytT6Hce4zqsjsMyfEVPEc_Ul6ShRZAfCt5XNFO45ulAvtX5cPW-dD7THfDo318tTKKQy-Mki-lMINxsG15hqHDKTv7PHmZZ4qX8n5zVWObNpY7YPuppm-DREOvlR6lwg2WGdggziQqfiHcGG1AeQY773pyHHRUd44Lo-LXwK-CKp1jp6PVG-JGa73-NltsqegGJ2bfuMQD5e6POGerW8Sl-6"/>
+<div>
+<h3 class="font-headline-md text-headline-md text-deep-earth mb-2">Airline Booking Prototype</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Interactive prototype simulating end-to-end airline booking functionalities, including flight search, reservation, and payment processing.</p>
+<a class="text-secondary font-label-sm flex items-center gap-2 hover:underline" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Techstack Section (Simplified List) -->
+<section class="py-section-padding px-gutter" id="techstack">
+<div class="max-w-3xl mx-auto">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg-mobile text-deep-earth">My Techstack</h2>
+<hr class="mt-4 border-tertiary/20"/>
+</div>
+<div class="space-y-12">
+<!-- Core Tools -->
+<div>
+<h3 class="font-headline-md text-primary mb-6">Core Tools</h3>
+<ul class="list-disc list-inside space-y-2 text-on-surface-variant font-body-md">
+<li>.NET / C#</li>
+<li>JavaScript</li>
+<li>HTML5</li>
+<li>CSS3</li>
+</ul>
+</div>
+<!-- MERN Tools -->
+<div>
+<h3 class="font-headline-md text-primary mb-6">MERN Tools</h3>
+<ul class="list-disc list-inside space-y-2 text-on-surface-variant font-body-md">
+<li>MongoDB</li>
+<li>Express.js</li>
+<li>ReactJS</li>
+<li>Node.js</li>
+</ul>
+</div>
+<!-- Other Tools -->
+<div>
+<h3 class="font-headline-md text-primary mb-6">Other Tools</h3>
+<ul class="list-disc list-inside space-y-2 text-on-surface-variant font-body-md">
+<li>TypeScript</li>
+<li>Git</li>
+<li>Postman</li>
+<li>ASP.NET</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section (Simplified Form) -->
+<section class="bg-soft-clay py-section-padding px-gutter" id="contact">
+<div class="max-w-3xl mx-auto">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg-mobile text-deep-earth">Contact Me</h2>
+<p class="font-body-md text-on-surface-variant mt-2">Send a message using the form below. I will get back to you as soon as I can.</p>
+<hr class="mt-6 border-tertiary/20"/>
+</div>
+<form class="space-y-8">
+<div class="space-y-1">
+<label class="font-label-sm text-deep-earth block">Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline focus:ring-0 focus:border-primary transition-colors py-2 px-0 text-on-surface placeholder:text-outline/50" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-deep-earth block">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-outline focus:ring-0 focus:border-primary transition-colors py-2 px-0 text-on-surface placeholder:text-outline/50" placeholder="your@email.com" type="email"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-deep-earth block">Message</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline focus:ring-0 focus:border-primary transition-colors py-2 px-0 text-on-surface placeholder:text-outline/50" placeholder="Tell me about your project..." rows="4"></textarea>
+</div>
+<div>
+<button class="bg-secondary text-on-secondary px-10 py-3 rounded-lg font-label-sm uppercase tracking-widest active:scale-95 transition-transform" type="submit">
+                            SUBMIT
+                        </button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface py-12 px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4 max-w-container-max mx-auto">
+<div class="text-center md:text-left">
+<span class="font-headline-md text-headline-md text-primary-fixed mb-2 block">Joe Pris C. Calpito</span>
+<p class="font-body-md text-on-tertiary-container/80">© 2024 Joe Pris C. Calpito. Crafted with intent.</p>
+</div>
+<div class="flex gap-6">
+<a class="text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors duration-300" href="#">LinkedIn</a>
+<a class="text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors duration-300" href="#">GitHub</a>
+<a class="text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors duration-300" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+<script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const drawer = document.getElementById('drawer');
+        const overlay = document.getElementById('overlay');
+        const drawerLinks = drawer.querySelectorAll('a');
+
+        function toggleDrawer() {
+            drawer.classList.toggle('-translate-x-full');
+            overlay.classList.toggle('hidden');
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+        menuToggle.addEventListener('click', toggleDrawer);
+        overlay.addEventListener('click', toggleDrawer);
+        drawerLinks.forEach(link => {
+            link.addEventListener('click', toggleDrawer);
+        });
+    </script>
+</body></html>
